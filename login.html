@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Bilile Drugstore</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Bilile Drugstore</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/products">Products</a>
+            <a href="/cart">Cart</a>
+            <a href="/login">Login</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Login</h2>
+        <form id="login-form">
+            <label>Email: <input type="email" name="email" required></label><br>
+            <label>Password: <input type="password" name="password" required></label><br>
+            <button type="submit">Login</button>
+        </form>
+        <p>Don't have an account? <a href="#">Register</a></p>
+    </main>
+    <footer>
+        <p>&copy; 2025 Bilile Drugstore</p>
+    </footer>
+    <script>
+        document.getElementById('login-form').onsubmit = function(e) {
+            e.preventDefault();
+            alert('Login functionality coming soon!');
+        };
+    </script>
+</body>
+</html>
